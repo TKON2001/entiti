@@ -1,0 +1,53 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  --background: #050505;
+  --panel: #0D0D0D;
+  --card: #151515;
+  --cardHover: #1E1E1E;
+  --border: rgba(255,255,255,0.10);
+  --textPrimary: rgba(255,255,255,0.92);
+  --textSecondary: rgba(255,255,255,0.62);
+  --textMuted: rgba(255,255,255,0.42);
+  --accent: #B8FF2C;
+  --success: #22C55E;
+  --warning: #FACC15;
+  --error: #EF4444;
+}
+
+html,
+body,
+#root {
+  min-height: 100vh;
+  margin: 0;
+  background: var(--background);
+  color: var(--textPrimary);
+}
+
+body {
+  font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+  letter-spacing: 0;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.scrollbar-thin::-webkit-scrollbar {
+  width: 8px;
+}
+
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.16);
+  border-radius: 999px;
+}

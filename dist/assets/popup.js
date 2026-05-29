@@ -1,0 +1,6 @@
+import{a as i,j as e,B as a,c,R as s}from"./styles.js";/**
+ * @license lucide-react v0.468.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const o=i("PanelRightOpen",[["rect",{width:"18",height:"18",x:"3",y:"3",rx:"2",key:"afitv7"}],["path",{d:"M15 3v18",key:"14nvp0"}],["path",{d:"m10 15-3-3 3-3",key:"1pgupc"}]]);function r(){async function n(){const[t]=await chrome.tabs.query({active:!0,currentWindow:!0});t!=null&&t.windowId&&await chrome.sidePanel.open({windowId:t.windowId})}return e.jsxs("div",{className:"w-72 bg-entiti-background p-3 text-white",children:[e.jsx("div",{className:"text-[11px] font-semibold uppercase text-entiti-accent",children:"Entiti OnePrompt"}),e.jsx("h1",{className:"mt-1 text-base font-bold",children:"AI TVC Pipeline Extension"}),e.jsx("p",{className:"mt-2 text-xs leading-5 text-white/55",children:"Mở side panel để tạo plan, ảnh reference ChatGPT và prompt clip Flow."}),e.jsx(a,{className:"mt-3 w-full",variant:"primary",icon:e.jsx(o,{size:14}),onClick:n,children:"Open Side Panel"})]})}c.createRoot(document.getElementById("root")).render(e.jsx(s.StrictMode,{children:e.jsx(r,{})}));

@@ -1,0 +1,42 @@
+{
+  "manifest_version": 3,
+  "name": "Entiti OnePrompt",
+  "short_name": "Entiti",
+  "description": "AI TVC Pipeline Extension for ChatGPT and Google Flow",
+  "version": "0.1.0",
+  "permissions": ["storage", "tabs", "activeTab", "scripting", "sidePanel", "downloads"],
+  "host_permissions": [
+    "https://chatgpt.com/*",
+    "https://chat.openai.com/*",
+    "https://labs.google/fx/tools/flow*"
+  ],
+  "background": {
+    "service_worker": "assets/background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Entiti OnePrompt"
+  },
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://chatgpt.com/*", "https://chat.openai.com/*"],
+      "js": ["assets/chatgptContent.js"],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": ["https://labs.google/fx/tools/flow*"],
+      "js": ["assets/flowContent.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "icons": {
+    "16": "icon16.png",
+    "32": "icon32.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  }
+}
